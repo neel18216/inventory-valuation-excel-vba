@@ -62,4 +62,4 @@ FIFO valued ending inventory **$157.00 higher** than LIFO, which gives FIFO the 
 
 Shiv Patel, **Neel Vhanesa**, Panth Shah and Mohammed Saifuddin. IDS 331, Professor Ozdogru.
 
-Neel's part: the four valuation methods section, with a worked Ground Coffee example for each method (slides 6–10).
+Neel built the workbook and wrote the VBA. Shiv, Panth and Mohammed wrote the report and slides, and each team member presented a section.
